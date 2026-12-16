@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ejercicio local de concienciación sobre phishing.">
+  <title>Laboratorio educativo | Aula Norte</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="safety-banner">
+    SIMULACIÓN ACADÉMICA · NO INTRODUZCAS CONTRASEÑAS NI DATOS PERSONALES
+  </div>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Aula Norte, inicio">
+      <span class="mark" aria-hidden="true">AN</span>
+      <span>Aula Norte <small>entorno ficticio</small></span>
+    </a>
+    <span class="presentation-link">Demo educativa local</span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Laboratorio aislado · datos de prueba</p>
+      <h1>Aprende a detectar la presión en línea</h1>
+      <p>Recorre un ejemplo ficticio y descubre sus señales de alerta. Esta actividad solo registra interacciones genéricas en una base local.</p>
+    </section>
+
+    <section id="message-stage" class="card message-card" aria-labelledby="message-title">
+      <div class="card-topline">
+        <span class="mail-icon" aria-hidden="true">✉</span>
+        <span>Ejemplo de mensaje · no enviado</span>
+      </div>
+      <p class="message-meta"><strong>De:</strong> Mesa de ayuda · Aula Norte (ficticia)</p>
+      <p class="message-meta"><strong>Asunto:</strong> Acción requerida hoy</p>
+      <h2 id="message-title">Aviso de práctica</h2>
+      <p>“Por una actualización, tu acceso podría pausarse hoy. Revisa el aviso para conocer los pasos recomendados.”</p>
+      <p class="message-note">Este mensaje está escrito para el ejercicio. No abras enlaces de mensajes inesperados en situaciones reales.</p>
+      <button id="open-demo" class="button button-primary" type="button">Abrir aviso de práctica</button>
+    </section>
+
+    <section id="landing-stage" class="card landing-card" aria-labelledby="landing-title" hidden>
+      <div class="card-topline">
+        <span class="demo-pill">SITIO FICTICIO · PRÁCTICA</span>
+        <span class="address-example">aula-norte.acceso-ejemplo.invalid</span>
+      </div>
+      <div class="brand-panel">
+        <div class="mark mark-large" aria-hidden="true">AN</div>
+        <p class="eyebrow">Aula Norte · servicio ficticio</p>
+        <h2 id="landing-title">Revisa el aviso de tu cuenta</h2>
+        <p>La página no solicita credenciales. En una situación real, una solicitud inesperada de iniciar sesión es una señal para detenerse y verificar.</p>
+      </div>
+      <div class="notice">
+        <strong>Antes de continuar</strong>
+        <p>Observa la dirección de ejemplo: el dominio termina en <code>.invalid</code>, reservado aquí como texto demostrativo y no como sitio real.</p>
+      </div>
+      <button id="continue-learning" class="button button-primary" type="button">Continuar a la explicación</button>
+    </section>
+
+    <section id="debrief-stage" class="card debrief-card" aria-labelledby="debrief-title" hidden>
+      <p class="eyebrow">Fin del ejercicio</p>
+      <h2 id="debrief-title">Pausa, verifica y reporta</h2>
+      <p>El objetivo era reconocer señales, no probar quién “cae”. Ninguna credencial ni dato personal se pidió o almacenó.</p>
+      <ul class="clue-list">
+        <li><strong>Urgencia:</strong> “hoy” presiona para actuar sin revisar.</li>
+        <li><strong>Autoridad:</strong> “Mesa de ayuda” puede sonar confiable, pero el remitente debe verificarse.</li>
+        <li><strong>Enlace inesperado:</strong> revisa el dominio completo y no dependas solo del candado HTTPS.</li>
+      </ul>
+      <div class="safe-actions">
+        <h3>Qué hacer ante un mensaje real</h3>
+        <p>No uses el enlace. Abre el sitio escribiendo su dirección conocida o contacta a soporte por un canal oficial. Reporta el mensaje si parece sospechoso.</p>
+      </div>
+      <div class="event-summary" aria-live="polite">
+        <strong>Registro local del ejercicio</strong>
+        <p id="summary">Consultando eventos genéricos...</p>
+      </div>
+      <button id="restart" class="button button-secondary" type="button">Reiniciar ejercicio</button>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+  <footer>
+    Demo educativa local · No envía mensajes · No recopila credenciales · No usa servicios externos
+  </footer>
+</body>
+</html>
