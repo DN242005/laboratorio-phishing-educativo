@@ -5,7 +5,6 @@ Proyecto académico para practicar la detección de señales de phishing en un e
 ## Entregables
 
 - `Documento_Diseno_y_Riesgos.md`: análisis de ingeniería social, arquitectura, manual de detección y propuesta de defensa.
-- `Presentacion_Concienciacion.html`: presentación autónoma para usuarios no técnicos.
 - `Implementacion/`: demo local y sus instrucciones.
 
 ## Ejecutar

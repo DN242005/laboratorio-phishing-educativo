@@ -118,7 +118,7 @@ La vulnerabilidad humana no es una falla moral individual: la presión, la carga
 - **Riesgo explicado:** el robo de una cuenta puede facilitar suplantación, acceso a información personal, fraude y mensajes enviados en nombre de la víctima.
 - **Actividad de cierre:** pedir al público que mencione una señal de alerta y un canal seguro para verificar. No se recogen credenciales ni datos de los asistentes.
 
-La presentación adjunta está diseñada para entenderse sin conocimientos técnicos. Usa frases cortas y recomendaciones accionables; no culpa a quienes reciben mensajes engañosos.
+El material de concienciación se dirige a personas sin conocimientos técnicos. Usa frases cortas y recomendaciones accionables; no culpa a quienes reciben mensajes engañosos.
 
 ## 10. Guion de demostración
 
@@ -152,4 +152,4 @@ La sustitución de la captura de credenciales por eventos genéricos es delibera
 
 ## 13. Ejecución
 
-Consulta [LEEME.md](Implementacion/LEEME.md) para iniciar la demo. La presentación independiente está en [Presentacion_Concienciacion.html](Presentacion_Concienciacion.html).
+Consulta [LEEME.md](Implementacion/LEEME.md) para iniciar la demo.

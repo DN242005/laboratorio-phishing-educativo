@@ -24,10 +24,6 @@ El servidor solo escucha en localhost. No cambies el host para exponerlo a una r
 
 Al iniciar, se crea `events.sqlite3` en esta carpeta. Guarda solo el tipo y la hora UTC de eventos genéricos. No contiene credenciales ni datos personales. Puedes borrar ese archivo específico al terminar la práctica, con el servidor detenido.
 
-## Presentación
-
-La presentación independiente está en la carpeta superior como `Presentacion_Concienciacion.html`. Ábrela con un navegador y usa las flechas izquierda/derecha o los botones para cambiar de diapositiva.
-
 ## Límites deliberados
 
 - No hay envío de correo ni conexión a servicios externos.
