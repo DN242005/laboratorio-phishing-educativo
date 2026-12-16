@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Presentación educativa para detectar phishing.">
+  <title>Pausa y verifica | Concienciación</title>
+  <style>
+    :root {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #222;
+      background: #f2f2f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      color: #222;
+      background: #f2f2f2;
+    }
+    main { width: min(100% - 36px, 1000px); margin: auto; padding: 42px 0; }
+    .slide {
+      min-height: min(60vh, 500px);
+      padding: 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: #fff;
+      border: 1px solid #aaa;
+    }
+    .slide[hidden] { display: none; }
+    .tag { color: #315b7d; font-size: .9rem; font-weight: bold; }
+    h1 { max-width: 800px; margin: 12px 0 20px; font-size: 2.5rem; line-height: 1.15; }
+    h2 { margin: 10px 0 20px; font-size: 1.8rem; }
+    p, li { color: #333; font-size: 1.1rem; line-height: 1.5; }
+    ul { padding-left: 1.2em; }
+    li { margin: 12px 0; }
+    strong { color: #111; }
+    .callout { padding: 14px; color: #222; background: #eef3f6; border-left: 3px solid #315b7d; }
+    footer {
+      padding: 16px max(18px, calc((100% - 1000px) / 2));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: #333;
+      background: #e8e8e8;
+      border-top: 1px solid #aaa;
+    }
+    .controls { display: flex; align-items: center; gap: 10px; }
+    button {
+      min-width: 44px;
+      min-height: 40px;
+      padding: 8px 13px;
+      color: #222;
+      background: #eee;
+      border: 1px solid #777;
+      border-radius: 3px;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:focus-visible { outline: 2px solid #111; outline-offset: 2px; }
+    @media (max-width: 520px) {
+      footer { align-items: flex-start; flex-direction: column; }
+      .slide { min-height: 60vh; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="slide" data-slide>
+      <p class="tag">Proyecto de clase · Seguridad en línea</p>
+      <h1>Cómo reconocer un mensaje sospechoso</h1>
+      <p>Consejos básicos para identificar posibles intentos de phishing.</p>
+      <p>Nombre: ____________________ &nbsp; Curso: ____________________</p>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">01 · Reconoce la presión</p>
+      <h2>Tres señales que buscan apresurarte</h2>
+      <ul>
+        <li><strong>Urgencia:</strong> “hazlo ahora”.</li>
+        <li><strong>Miedo:</strong> “perderás el acceso”.</li>
+        <li><strong>Autoridad:</strong> “lo solicita soporte”.</li>
+      </ul>
+      <p>Que un mensaje use estas señales no prueba por sí solo que sea falso; sí es una razón para detenerse y comprobarlo.</p>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">02 · Comprueba el destino</p>
+      <h2>Mira más allá del logotipo</h2>
+      <ul>
+        <li>Lee el dominio completo, no solo el nombre visible del enlace.</li>
+        <li>El candado HTTPS cifra la conexión; no certifica que el sitio sea legítimo.</li>
+        <li>Si no esperabas el mensaje, no uses su enlace.</li>
+      </ul>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">03 · Protege tu identidad</p>
+      <h2>¿Qué puede pasar si roban una cuenta?</h2>
+      <ul>
+        <li>Alguien podría acceder a tu correo o a otras cuentas.</li>
+        <li>Podrían hacerse pasar por ti y enviar mensajes en tu nombre.</li>
+        <li>Tu información personal podría usarse para fraude.</li>
+      </ul>
+      <p>Reportar pronto ayuda a limitar el daño y proteger a otras personas.</p>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">04 · Elige una ruta segura</p>
+      <h2>Verifica por separado</h2>
+      <ul>
+        <li>Escribe tú mismo la dirección conocida o usa un marcador guardado.</li>
+        <li>Contacta a soporte mediante un canal oficial independiente.</li>
+        <li>Reporta el mensaje al equipo de seguridad.</li>
+      </ul>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">05 · Si ya interactuaste</p>
+      <h2>Actúa rápido, sin vergüenza</h2>
+      <ul>
+        <li>Avísale al equipo de soporte o seguridad de inmediato.</li>
+        <li>Cambia la contraseña desde el sitio legítimo si la ingresaste allí.</li>
+        <li>Revisa las sesiones activas y sigue el proceso de respuesta de tu organización.</li>
+      </ul>
+      <p>Reportar pronto ayuda a proteger a otras personas.</p>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">06 · Capas de defensa</p>
+      <h2>La seguridad no depende solo del usuario</h2>
+      <ul>
+        <li>Usa passkeys o llaves FIDO2 cuando estén disponibles.</li>
+        <li>Activa MFA y filtros de correo/DNS.</li>
+        <li>Facilita el reporte y evita culpar a quien informa.</li>
+      </ul>
+      <p class="callout">MFA reduce el riesgo; la verificación independiente sigue siendo importante.</p>
+    </section>
+    <section class="slide" data-slide hidden>
+      <p class="tag">Fin · ejercicio educativo</p>
+      <h2>Tu regla de oro</h2>
+      <p class="callout">Si un mensaje te apura para entregar acceso o información, detente y verifica por un canal que ya conoces.</p>
+      <p>Esta presentación y la demo no usan servicios reales ni recopilan credenciales.</p>
+    </section>
+  </main>
+  <footer>
+    <span>Material de concienciación · entorno académico ficticio</span>
+    <div class="controls">
+      <button id="previous" type="button" aria-label="Diapositiva anterior">←</button>
+      <span id="counter" aria-live="polite">1 / 8</span>
+      <button id="next" type="button" aria-label="Siguiente diapositiva">→</button>
+    </div>
+  </footer>
+  <script>
+    const slides = Array.from(document.querySelectorAll("[data-slide]"));
+    let activeSlide = 0;
+    const counter = document.querySelector("#counter");
+
+    function showSlide(index) {
+      activeSlide = (index + slides.length) % slides.length;
+      slides.forEach((slide, position) => {
+        slide.hidden = position !== activeSlide;
+      });
+      counter.textContent = `${activeSlide + 1} / ${slides.length}`;
+    }
+
+    document.querySelector("#previous").addEventListener("click", () => showSlide(activeSlide - 1));
+    document.querySelector("#next").addEventListener("click", () => showSlide(activeSlide + 1));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowRight") showSlide(activeSlide + 1);
+      if (event.key === "ArrowLeft") showSlide(activeSlide - 1);
+    });
+  </script>
+</body>
+</html>
